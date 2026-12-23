@@ -6,7 +6,7 @@ I lead technical AI products from research to working systems, and I've shipped 
 
 ### Building now
 
-- **[reckon-mcp](https://github.com/SidScott1410/reckon-mcp)** · `pip install reckon-runtime`<br>Economic proprioception for coding agents: they sense their own spend, break their own loops, and delegate to cheaper models. 30 of 30 SWE-bench tasks solved for **89.4% less** than Opus alone, when sent straight to those models.
+- **[reckon-mcp](https://github.com/SidScott1410/reckon-mcp)** · `pip install reckon-runtime`<br>Economic proprioception for coding agents: they sense their own spend, break their own loops, and delegate to cheaper models. Routed directly, 30 of 30 SWE-bench tasks were solved for **89.4% less** than Opus alone. In a separate test, Opus delegated **14 of 15** bounded tasks unprompted, for a **14–22% net saving**.
 - **[berth](https://github.com/reckonresearch/reckon)** · `pip install berth-placement`<br>Predicts what an inference workload costs on a GPU before you rent it. Worst error on an accelerator it had never seen: **9.5%**.
 - **[tokenprice](https://github.com/SidScott1410/tokenprice)** and **[agent-cost](https://github.com/SidScott1410/agent-cost)**<br>Hourly LLM prices from 80+ providers, and what your agent's wasted tokens cost in dollars.
 
