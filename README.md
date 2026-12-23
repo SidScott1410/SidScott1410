@@ -1,35 +1,15 @@
 # Sidney Scott
 
-**Builder · Investor · AI Researcher**
+I build the systems that let autonomous AI agents sense and bound their own spend: live cost accounting, deterministic loop breakers, and cost-aware routing. More at [sidney.fyi](https://www.sidney.fyi/).
 
-I build and measure systems at the boundary between digital intelligence and the physical world.
+### Open source
 
-My work connects **AI economics, inference infrastructure, and Cognitive & World Models**. I study how physical constraints shape the cost and deployment of intelligence, and how machines learn to represent and act on the world. The public work here connects research questions to reproducible measurements and working infrastructure.
+- **[reckon-mcp](https://github.com/SidScott1410/reckon-mcp)** · `pip install reckon-runtime`<br>Economic proprioception for Claude Code. Sending 30 SWE-bench tasks to cheaper models cost **89.4% less** than Opus alone, with 30 of 30 solved both ways. Opus delegates bounded work unprompted (**14 of 15** tasks, net saving 14–22%). `reckon heal` cut cost per solved task by **51.5%** (p < 0.0001). The loop breaker cut the spread in session cost by **over 50%** (p = 0.03); average cost didn't change significantly.
+- **[berth](https://github.com/reckonresearch/reckon)** · `pip install berth-placement`<br>Predicts what an inference workload costs on a GPU before you rent it: a closed-form roofline plus M/M/c queueing, with priors for MI300X, H100, A100 and L40S. Worst error on an accelerator it had never seen: **9.5%**.
+- **[tokenprice](https://github.com/SidScott1410/tokenprice)**<br>LLM prices across **80+ providers**, refreshed hourly, with a source URL and timestamp on every number.
+- **[agent-cost](https://github.com/SidScott1410/agent-cost)**<br>Sorts every token an agent spends into served, retried, discarded, late or error, and prices the waste.
 
-## Open work
+### Research
 
-### [Reckon](https://github.com/reckonresearch/reckon)
-
-Adaptive placement infrastructure for AI inference. **berth** predicts workload cost and latency; **sounding** independently measures the real system; **pilot** adapts placement as conditions change, within a declared autonomy policy.
-
-The goal is to make inference decisions in terms of useful work delivered under latency and quality constraints, not simply GPU-hours or benchmark throughput.
-
-[Code](https://github.com/reckonresearch/reckon) · [Documentation](https://docs.reckonresearch.com/) · [Defect register](https://github.com/reckonresearch/reckon/blob/main/DEFECTS.md)
-
-### [The Mismatch Tax](https://github.com/reckonresearch/mismatch-tax)
-
-The pre-registered empirical companion to *The Mismatch Tax*: comparing delivered decode throughput with a declared ceiling on the Reckon measured corpus. Hypotheses, measurement provenance, analysis code, and results are public so the claims can be examined and reproduced.
-
-[Code](https://github.com/reckonresearch/mismatch-tax) · [Results](https://github.com/reckonresearch/mismatch-tax/blob/main/RESULTS.md) · [Paper](https://www.sidney.fyi/papers/the-mismatch-tax.pdf)
-
-## Selected research
-
-- [The Missing Meter](https://themissingmeter.org/) · Measuring the cost of AI's useful output.
-- [Via Negativa](https://theashbyinstitute.org/publications/via-negativa/read#p0) · Constraint-based forecasts of the AI economy.
-- [Mastery Models](https://www.sidney.fyi/papers/mastery-models-developmental-intelligence.pdf) · Developmental intelligence.
-
-[Full publications archive](https://www.sidney.fyi/publications/)
-
----
-
-[Website](https://www.sidney.fyi/) · [Mind Meets Matter](https://www.mindmeetsmatter.com/)
+- [Why Autonomous Agents Need Economic Proprioception](https://github.com/SidScott1410/reckon-mcp/blob/main/THESIS.md) · [raw evaluation data](https://github.com/SidScott1410/reckon-mcp/tree/main/evals/results), including the misses
+- [The Missing Meter](https://themissingmeter.org/), on measuring AI's useful output · [all publications](https://www.sidney.fyi/publications/)
