@@ -1,15 +1,30 @@
 # Sidney Scott
 
-I build the systems that let autonomous AI agents sense and bound their own spend: live cost accounting, deterministic loop breakers, and cost-aware routing. More at [sidney.fyi](https://www.sidney.fyi/).
+**Deep tech builder and AI researcher**
 
-### Open source
+I lead technical AI products from research to working systems, and I've shipped both kinds: physical (robot fleets, sensor networks) and digital (software platforms, AI agent infrastructure). Today I build tools that let AI agents sense what they spend, and measure what intelligence costs to run. More at [sidney.fyi](https://www.sidney.fyi/).
 
-- **[reckon-mcp](https://github.com/SidScott1410/reckon-mcp)** · `pip install reckon-runtime`<br>Economic proprioception for Claude Code. Sending 30 SWE-bench tasks to cheaper models cost **89.4% less** than Opus alone, with 30 of 30 solved both ways. Opus delegates bounded work unprompted (**14 of 15** tasks, net saving 14–22%). `reckon heal` cut cost per solved task by **51.5%** (p < 0.0001). The loop breaker cut the spread in session cost by **over 50%** (p = 0.03); average cost didn't change significantly.
-- **[berth](https://github.com/reckonresearch/reckon)** · `pip install berth-placement`<br>Predicts what an inference workload costs on a GPU before you rent it: a closed-form roofline plus M/M/c queueing, with priors for MI300X, H100, A100 and L40S. Worst error on an accelerator it had never seen: **9.5%**.
-- **[tokenprice](https://github.com/SidScott1410/tokenprice)**<br>LLM prices across **80+ providers**, refreshed hourly, with a source URL and timestamp on every number.
-- **[agent-cost](https://github.com/SidScott1410/agent-cost)**<br>Sorts every token an agent spends into served, retried, discarded, late or error, and prices the waste.
+### Building now
+
+- **[reckon-mcp](https://github.com/SidScott1410/reckon-mcp)** · `pip install reckon-runtime`<br>Economic proprioception for coding agents: they sense their own spend, break their own loops, and delegate to cheaper models. 30 of 30 SWE-bench tasks solved for **89.4% less** than Opus alone, when sent straight to those models.
+- **[berth](https://github.com/reckonresearch/reckon)** · `pip install berth-placement`<br>Predicts what an inference workload costs on a GPU before you rent it. Worst error on an accelerator it had never seen: **9.5%**.
+- **[tokenprice](https://github.com/SidScott1410/tokenprice)** and **[agent-cost](https://github.com/SidScott1410/agent-cost)**<br>Hourly LLM prices from 80+ providers, and what your agent's wasted tokens cost in dollars.
+
+### Products I've built
+
+**Physical**
+- **Amazon Robotics.** On the first team to deploy Kiva robots inside Amazon. Grew AGV/AMR fleets from 25 to 100 robots per building across 10 sites, on the queueing, optimization and physical-world models that scaled them: a world model in practice, before the term was common.
+- **Fridgio, co-founder and CTO.** Sensor networks, edge computing and live telemetry for cold-chain freight. $100M in freight GMV.
+
+**Digital**
+- **Apple.** Product manager on the launch of the Mac App Store, Apple's digital distribution platform for the Mac: 1M downloads in 24 hours, 100M in the first year.
+- **GoCrazy, founder and CEO.** Offline-first commerce for unreliable networks in Pakistan. 1M monthly users.
+- **GroomGraph, founder and CEO.** Marketplace, business software and point of sale. 500K users, acquired in 2019.
 
 ### Research
 
-- [Why Autonomous Agents Need Economic Proprioception](https://github.com/SidScott1410/reckon-mcp/blob/main/THESIS.md) · [raw evaluation data](https://github.com/SidScott1410/reckon-mcp/tree/main/evals/results), including the misses
-- [The Missing Meter](https://themissingmeter.org/), on measuring AI's useful output · [all publications](https://www.sidney.fyi/publications/)
+I run [Reckon Research](https://www.reckonresearch.com/), an independent lab on the cost and physics of AI compute. I publish the raw data, including the misses.
+
+[Economic proprioception for agents](https://github.com/SidScott1410/reckon-mcp/blob/main/THESIS.md) · [The Missing Meter](https://themissingmeter.org/) · [Mastery Models](https://www.sidney.fyi/papers/mastery-models-developmental-intelligence.pdf) · [All publications](https://www.sidney.fyi/publications/)
+
+Earlier, I founded [Driving Forces](https://techcrunch.com/2024/07/03/deep-tech-venture-capital-sidney-scott/), a deep tech fund that backed 25 companies, including SpaceX, xAI and Figure AI.
