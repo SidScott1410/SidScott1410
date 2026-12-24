@@ -15,7 +15,7 @@ An autonomous agent needs a signal it can use and a limit it can't argue with. I
 
 ![Scorecard. reckon-mcp: 89.4% lower cost on workers with 30 of 30 SWE-bench tasks solved, 51.5% lower cost per solved task with reckon heal, 23 of 28 risky changes caught with 0 of 28 false alarms, 3 of 3 runaway sessions ended in offline replay. reckon-proxy: 0.05 ms per atomic charge, 82,500 fuzz cases with 0 crashes, 125 of 125 rule-breaking calls refused, 0 runtime dependencies](https://raw.githubusercontent.com/SidScott1410/SidScott1410/main/assets/scorecard.svg)
 
-**Read the papers:** [The Oversight Tax](https://github.com/SidScott1410/reckon-mcp/blob/main/papers/01-the-oversight-tax-positioning.md), on why agents need both tiers, and [Methodology and Results](https://github.com/SidScott1410/reckon-mcp/blob/main/papers/02-reckon-methodology-and-results.md), with the specification, 442 live runs and $0.00 reproduction steps.
+**Read the papers:** [The Oversight Tax](https://github.com/SidScott1410/reckon-mcp/blob/main/papers/01-the-oversight-tax-positioning.md), on why agents need both tiers, and [The Meter and the Brake](https://github.com/SidScott1410/reckon-mcp/blob/main/papers/02-reckon-methodology-and-results.md), with the specification, 442 live runs and $0.00 reproduction steps.
 
 ### Also building
 
