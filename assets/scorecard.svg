@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 612" width="1200" height="612" role="img" aria-label="Scorecard. Tier 1: reckon-mcp: 89.4% lower cost on workers, 30 of 30 SWE-bench tasks, $1.82 against $17.13; −51.5% cost per solved task, reckon heal, 30 sessions, one repo, p &lt; 0.0001; 23/28 risky changes caught, blind set, 0 of 28 false alarms; 3/3 runaway sessions ended, offline replay, 0 of 99 others stopped. Tier 2: reckon-proxy: 0.05 ms per atomic charge, SQLite WAL, median of 2,000 on an Apple M4; 82,500 fuzz cases, 0 crashes, requests, streams, tool calls, provider replies; 125/125 rule-breaking calls refused, 0 reached the server, local mocks; 0 runtime dependencies, Python 3.11 or newer and nothing else." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>Scorecard. Tier 1: reckon-mcp: 89.4% lower cost on workers, 30 of 30 SWE-bench tasks, $1.82 against $17.13; −51.5% cost per solved task, reckon heal, 30 sessions, one repo, p &lt; 0.0001; 23/28 risky changes caught, blind set, 0 of 28 false alarms; 3/3 runaway sessions ended, offline replay, 0 of 99 others stopped. Tier 2: reckon-proxy: 0.05 ms per atomic charge, SQLite WAL, median of 2,000 on an Apple M4; 82,500 fuzz cases, 0 crashes, requests, streams, tool calls, provider replies; 125/125 rule-breaking calls refused, 0 reached the server, local mocks; 0 runtime dependencies, Python 3.11 or newer and nothing else.</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#257de0"/></marker></defs>
+<rect x="0" y="0" width="1200" height="612" rx="18" fill="#0d1117"/>
+<text x="40" y="54" font-size="28" fill="#e6edf3" font-weight="700" text-anchor="start">The reckon runtime, measured</text>
+<text x="1160" y="54" font-size="18" fill="#9da7b1" font-weight="400" text-anchor="end">1,495 tests across both tiers</text>
+<text x="40" y="108" font-size="20" fill="#e6edf3" font-weight="600" text-anchor="start">Tier 1: reckon-mcp</text>
+<text x="1160" y="108" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="end">In the loop · v0.7.0 · 924 tests</text>
+<rect x="40" y="126" width="268" height="190" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="60" y="186" font-size="44" fill="#e6edf3" font-weight="700" text-anchor="start">89.4%</text>
+<text x="60" y="222" font-size="17" fill="#e6edf3" font-weight="400" text-anchor="start">lower cost on workers</text>
+<text x="60" y="256" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">30 of 30 SWE-bench tasks,</text>
+<text x="60" y="279" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">$1.82 against $17.13</text>
+<rect x="324" y="126" width="268" height="190" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="344" y="186" font-size="44" fill="#e6edf3" font-weight="700" text-anchor="start">−51.5%</text>
+<text x="344" y="222" font-size="17" fill="#e6edf3" font-weight="400" text-anchor="start">cost per solved task</text>
+<text x="344" y="256" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">reckon heal, 30 sessions,</text>
+<text x="344" y="279" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">one repo, p &lt; 0.0001</text>
+<rect x="608" y="126" width="268" height="190" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="628" y="186" font-size="44" fill="#e6edf3" font-weight="700" text-anchor="start">23/28</text>
+<text x="628" y="222" font-size="17" fill="#e6edf3" font-weight="400" text-anchor="start">risky changes caught</text>
+<text x="628" y="256" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">blind set, 0 of 28</text>
+<text x="628" y="279" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">false alarms</text>
+<rect x="892" y="126" width="268" height="190" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="912" y="186" font-size="44" fill="#e6edf3" font-weight="700" text-anchor="start">3/3</text>
+<text x="912" y="222" font-size="17" fill="#e6edf3" font-weight="400" text-anchor="start">runaway sessions ended</text>
+<text x="912" y="256" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">offline replay, 0 of 99</text>
+<text x="912" y="279" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">others stopped</text>
+<text x="40" y="378" font-size="20" fill="#e6edf3" font-weight="600" text-anchor="start">Tier 2: reckon-proxy</text>
+<text x="1160" y="378" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="end">On the wire · v0.5.0 · 571 tests</text>
+<rect x="40" y="396" width="268" height="190" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="60" y="456" font-size="44" fill="#e6edf3" font-weight="700" text-anchor="start">0.05 ms</text>
+<text x="60" y="492" font-size="17" fill="#e6edf3" font-weight="400" text-anchor="start">per atomic charge</text>
+<text x="60" y="526" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">SQLite WAL, median of</text>
+<text x="60" y="549" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">2,000 on an Apple M4</text>
+<rect x="324" y="396" width="268" height="190" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="344" y="456" font-size="44" fill="#e6edf3" font-weight="700" text-anchor="start">82,500</text>
+<text x="344" y="492" font-size="17" fill="#e6edf3" font-weight="400" text-anchor="start">fuzz cases, 0 crashes</text>
+<text x="344" y="526" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">requests, streams, tool</text>
+<text x="344" y="549" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">calls, provider replies</text>
+<rect x="608" y="396" width="268" height="190" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="628" y="456" font-size="44" fill="#e6edf3" font-weight="700" text-anchor="start">125/125</text>
+<text x="628" y="492" font-size="17" fill="#e6edf3" font-weight="400" text-anchor="start">rule-breaking calls refused</text>
+<text x="628" y="526" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">0 reached the server,</text>
+<text x="628" y="549" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">local mocks</text>
+<rect x="892" y="396" width="268" height="190" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="912" y="456" font-size="44" fill="#e6edf3" font-weight="700" text-anchor="start">0</text>
+<text x="912" y="492" font-size="17" fill="#e6edf3" font-weight="400" text-anchor="start">runtime dependencies</text>
+<text x="912" y="526" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">Python 3.11 or newer</text>
+<text x="912" y="549" font-size="16" fill="#9da7b1" font-weight="400" text-anchor="start">and nothing else</text>
+</svg>
